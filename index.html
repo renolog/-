@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Экзаменационные билеты — JavaScript</title>
+  <link rel="stylesheet" href="./assets/style.css"/>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <div class="h1">Экзаменационные билеты (JS)</div>
+          <div class="sub">Теория + практика + готовые решения. Поиск, тема, копирование кода.</div>
+        </div>
+      </div>
+
+      <div class="controls">
+        <div class="search" title="Поиск по билетам">
+          <span style="opacity:.8">🔎</span>
+          <input id="q" placeholder="Поиск по теме/тексту…" autocomplete="off"/>
+        </div>
+        <button class="btn" id="themeBtn" type="button">☀️ Тема</button>
+        <span class="pill" id="count">Билетов: 20/20</span>
+      </div>
+    </div>
+
+    <div class="layout">
+      <aside class="side">
+        <div class="sideHead">
+          <strong>Список билетов</strong>
+          <div class="sub">Кликни по билету слева, чтобы открыть.</div>
+        </div>
+        <div class="list" id="list"></div>
+      </aside>
+
+      <main class="main">
+        <div class="mainHead">
+          <div class="mainTitle" id="mainTitle">Выбери билет слева</div>
+          <div class="mainMeta" id="mainMeta">—</div>
+        </div>
+
+        <div class="content">
+          <section class="section">
+            <h3>Теория</h3>
+            <div class="body" id="theoryBody"></div>
+          </section>
+
+          <section class="section">
+            <h3>Практика</h3>
+            <div class="body" id="practiceBody"></div>
+          </section>
+
+          <section class="section">
+            <h3>Решение и объяснение</h3>
+            <div class="body" id="explainBody"></div>
+
+            <div class="preWrap" style="margin-top:12px">
+              <div class="preBar">
+                <div class="small">Решение (код)</div>
+                <button class="btn" id="copyBtn" type="button">📋 Копировать</button>
+              </div>
+              <pre><code id="code"></code></pre>
+            </div>
+          </section>
+
+          <div class="footer">
+            <div>Подсказка: можно открыть билет напрямую: <code>#ticket-12</code></div>
+            <div>Сайт работает локально — открой <code>index.html</code></div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script src="./data/tickets.js"></script>
+  <script src="./assets/app.js" defer></script>
+</body>
+</html>
